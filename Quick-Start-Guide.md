@@ -1,6 +1,7 @@
 ## Including Opts in your code
 
-To use Opts, simply copy the Opts.hpp header file 
+To use Opts, simply `#include "Opts.hpp"` in your code and copy this header into your local directory.
+Alternatively, copy the header into an install location, such as /usr/local/include on UNIX systems, and `#include <Opts.hpp>` instead.
 
 ## Creating an options array
 

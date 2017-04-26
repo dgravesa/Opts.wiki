@@ -25,12 +25,14 @@ An option of all zeroes is required to denote the end of the array.
 
 ## Configuring OptHandler
 
+Initialization function:
 ```c++
 OptHandler opt_handler;
 ...
 opt_handler.init(options, argc, argv);
 ```
 
+Constructor:
 ```c++
 OptHandler opt_handler(options, argc, argv);
 ```

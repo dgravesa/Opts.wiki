@@ -2,7 +2,7 @@
 
 # What is Opts?
 
-**Opts** is a header-only utility for command line parsing in C++ based loosely on GNU getopt.
+**Opts** is a header-only utility for command line parsing in C++ based loosely on GNU [getopt](https://www.gnu.org/software/libc/manual/html_node/Getopt.html).
 Using the `OptHandler` class, users can implement command line options quickly based on POSIX conventions.
 This class provides two methods for retrieving options: `OptHandler::getOpt` retrieves option code characters and their corresponding arguments, while `OptHandler::getNonOptArg` retrieves non-option command line arguments.
 Opts accepts both short options and long options.

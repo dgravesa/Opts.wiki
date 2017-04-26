@@ -28,7 +28,11 @@ The description field is only used by `OptHandler::printUsage` to explain what t
 int main(int argc, char **argv)
 {
     OptHandler opt_handler;
+
     ...
+
     opt_handler.init(options, argc, argv);
+
+    ...
 }
 ```

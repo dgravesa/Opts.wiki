@@ -22,4 +22,13 @@ The '?' character is reserved for handling errors such as an unrecognized option
 The type field must be set to `REQUIRED_ARG`, `OPTIONAL_ARG`, or `NO_ARG`.
 The description field is only used by `OptHandler::printUsage` to explain what the option does.
 
-##
+## Configuring OptHandler
+
+```c++
+int main(int argc, char **argv)
+{
+    OptHandler opt_handler;
+    ...
+    opt_handler.init(options, argc, argv);
+}
+```

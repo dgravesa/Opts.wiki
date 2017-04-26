@@ -1,4 +1,4 @@
-![Opts logo](https://github.com/dgravesa/Opts/blob/master/logo.png)
+![Opts logo](../blob/master/logo.png)
 
 # What is Opts?
 

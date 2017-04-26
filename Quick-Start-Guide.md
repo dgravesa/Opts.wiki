@@ -17,22 +17,26 @@ static Option options[] =
 
 Each option consists of four fields: a long ID, a short ID, a type, and a description.
 The long ID and description fields are optional and may be ignored by setting to NULL.
-The short ID must be an alpha-numeric character, and all options must have a unique short identifier.
+All options must have a unique, alpha-numeric short identifier.
 The '?' character is reserved for handling errors such as an unrecognized option or a missing argument.
 The type field must be set to `REQUIRED_ARG`, `OPTIONAL_ARG`, or `NO_ARG`.
 The description field is only used by `OptHandler::printUsage` to explain what the option does.
+An option of all zeroes is required to denote the end of the array.
 
 ## Configuring OptHandler
 
 ```c++
-int main(int argc, char **argv)
-{
-    OptHandler opt_handler;
-
-    ...
-
-    opt_handler.init(options, argc, argv);
-
-    ...
-}
+OptHandler opt_handler;
+...
+opt_handler.init(options, argc, argv);
 ```
+
+```c++
+OptHandler opt_handler(options, argc, argv);
+```
+
+Use `OptHandler::init` or the corresponding constructor to configure the option parser.
+The initialization function expects an array of options as specified above as well as `argc` and `argv`, arguments to the main function.
+After initialization, the options array should not be altered or freed as the internal structure of `OptHandler` retains pointers to the array members.
+
+## Parsing options with OptHandler

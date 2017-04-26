@@ -1,8 +1,6 @@
-
+## Creating an options array
 
 ```c++
-#include "Opts.hpp"
-
 static Option options[] =
 {
     { "help", 'h', NO_ARG, NULL },                   // this option does not take an argument
@@ -12,3 +10,8 @@ static Option options[] =
 };
 ```
 
+Each option consists of four fields: a long ID, a short ID, a type, and a description.
+The long ID and description fields are optional and may be ignored by setting to NULL.
+The short ID must be an alpha-numeric character, and all options must have a unique short identifier.
+The '?' character is reserved for handling errors such as an unrecognized option or a missing argument.
+The type field must be set to `REQUIRED_ARG`, `OPTIONAL_ARG`, or `NO_ARG`.

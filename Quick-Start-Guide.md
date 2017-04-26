@@ -42,3 +42,5 @@ The initialization function expects an array of options as specified above as we
 After initialization, the options array should not be altered or freed as the internal structure of `OptHandler` retains pointers to the array members.
 
 ## Parsing options with OptHandler
+
+TODO

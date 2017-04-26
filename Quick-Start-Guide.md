@@ -1,3 +1,7 @@
+## Including Opts in your code
+
+To use Opts, simply copy the Opts.hpp header file 
+
 ## Creating an options array
 
 ```c++
@@ -15,3 +19,6 @@ The long ID and description fields are optional and may be ignored by setting to
 The short ID must be an alpha-numeric character, and all options must have a unique short identifier.
 The '?' character is reserved for handling errors such as an unrecognized option or a missing argument.
 The type field must be set to `REQUIRED_ARG`, `OPTIONAL_ARG`, or `NO_ARG`.
+The description field is only used by `OptHandler::printUsage` to explain what the option does.
+
+##

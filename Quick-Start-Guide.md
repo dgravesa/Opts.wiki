@@ -97,3 +97,9 @@ Non-option arguments are parsed using the `OptHandler::getNonOptArg` method.
 The method returns true if a non-option argument is found and false otherwise.
 Only non-option arguments that have already been detected by `OptHandler::getOpt` will be found.
 Thus, it is best to perform non-option argument parsing after all options have been parsed and `OptHandler::getOpt` has returned false.
+
+## Printing usage dialog
+
+```c++
+opt_handler.printUsage("usage: this_program [-s seed] [-o output] [file ...]");
+```

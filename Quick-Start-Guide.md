@@ -100,6 +100,18 @@ Thus, it is best to perform non-option argument parsing after all options have b
 
 ## Printing usage dialog
 
+Command:
 ```c++
 opt_handler.printUsage("usage: this_program [-s seed] [-o output] [file ...]");
+```
+
+Output:
+```
+usage: this_program [-s seed] [-o output] [file ...]
+
+command line options:
+  -h, --help                 
+  -s[VALUE], --seed[=VALUE]  : set seed value
+  -o VALUE                   : set output file
+
 ```

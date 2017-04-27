@@ -68,3 +68,9 @@ while (opt_handler.getOpt(opt_code, opt_arg))
     };
 }
 ```
+
+Options are parsed using the `OptHandler::getOpt` method.
+The method returns true until all options have been parsed or until a stop option "--" is detected.
+If an error is detected, the method will still return true, but the option code will be set to '?', which allow developers to decide how to exit.
+Any subsequent calls to `OptHandler::getOpt` will return false after an error is detected.
+All command line arguments starting with a hyphen are assumed to be options.

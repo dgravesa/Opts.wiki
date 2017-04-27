@@ -81,3 +81,14 @@ When a stop option is detected, `OptHandler::getOpt` returns false, and all rema
 
 **NOTE:** During parsing, OptHandler directly modifies the `argv` array.
 In general, users should not expect this array to be intact after parsing.
+
+## Parsing non-option arguments with OptHandler
+
+```c++
+std::string non_opt_arg;
+
+while (opt_handler.getNonOptArg(non_opt_arg))
+{
+    ... // do something with non_opt_arg
+}
+```

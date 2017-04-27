@@ -43,4 +43,28 @@ After initialization, the options array should not be altered or freed as the in
 
 ## Parsing options with OptHandler
 
-TODO
+```c++
+char opt_code;
+std::string opt_arg;
+
+while (opt_handler.getOpt(opt_code, opt_arg))
+{
+    switch (opt_code)
+    {
+        case 'h':
+            ...
+
+        case 's':
+            ...
+
+        case 'o':
+            ...
+
+        case '?': // error occurred
+            ...
+
+        default:
+            break;
+    };
+}
+```

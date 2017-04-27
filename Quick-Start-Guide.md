@@ -115,3 +115,6 @@ command line options:
   -o VALUE                   : set output file
 
 ```
+
+OptHandler provides a simple method to print usage dialogs based on the options provided at initialization.
+By using `OptHandler::printUsage`, developers can access a modest usage dialog without having to write one from scratch.

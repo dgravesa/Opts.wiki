@@ -71,6 +71,13 @@ while (opt_handler.getOpt(opt_code, opt_arg))
 
 Options are parsed using the `OptHandler::getOpt` method.
 The method returns true until all options have been parsed or until a stop option "--" is detected.
-If an error is detected, the method will still return true, but the option code will be set to '?', which allow developers to decide how to exit.
-Any subsequent calls to `OptHandler::getOpt` will return false after an error is detected.
+If an error is detected, the method will still return true, but the option code will be set to '?', which allows developers to decide how to exit.
+Upon error, any subsequent calls to `OptHandler::getOpt` will return false.
+Examples of errors include unrecognized options, missing required arguments, and providing arguments when option expects none.
+
 All command line arguments starting with a hyphen are assumed to be options.
+If non-option arguments starting with a hyphen are required, users can provide them after a stop option "--".
+When a stop option is detected, `OptHandler::getOpt` returns false, and all remaining arguments that have yet to be parsed are assumed to be non-option arguments.
+
+**NOTE:** During parsing, OptHandler directly modifies the `argv` array.
+In general, users should not expect this array to be intact after parsing.

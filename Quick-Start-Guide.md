@@ -92,3 +92,8 @@ while (opt_handler.getNonOptArg(non_opt_arg))
     ... // do something with non_opt_arg
 }
 ```
+
+Non-option arguments are parsed using the `OptHandler::getNonOptArg` method.
+The method returns true if a non-option argument is found and false otherwise.
+Only non-option arguments that have already been detected by `OptHandler::getOpt` will be found.
+Thus, it is best to perform non-option argument parsing after all options have been parsed and `OptHandler::getOpt` has returned false.
